@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.header {
+    background: #003366;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    opacity: 0.9;
+}
+
+.badge-sobrescrever {
+    display: inline-block;
+    background: #ff6600;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.content {
+    padding: 30px;
+}
+
+.pasta-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: monospace;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-converter {
+    background: #003366;
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #003366;
+}
+
+.stat-label {
+    color: #666;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+.progress-section {
+    margin: 20px 0;
+    display: none;
+}
+
+.progress-bar {
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 30px;
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    width: 0%;
+    height: 100%;
+    transition: width 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.log-area {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: 'Consolas', monospace;
+    font-size: 12px;
+    height: 400px;
+    overflow-y: auto;
+}
+
+.log-entry {
+    margin-bottom: 5px;
+    font-family: monospace;
+    padding: 2px 5px;
+    border-left: 3px solid transparent;
+}
+
+.log-success {
+    color: #4ec9b0;
+    border-left-color: #4ec9b0;
+}
+
+.log-error {
+    color: #f48771;
+    border-left-color: #f48771;
+}
+
+.log-warning {
+    color: #ce9178;
+    border-left-color: #ce9178;
+}
+
+.log-info {
+    color: #9cdcfe;
+    border-left-color: #9cdcfe;
+}
+
+.log-overwrite {
+    color: #ffaa44;
+    border-left-color: #ffaa44;
+}
+
+.status-text {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .input-group {
+        flex-direction: column;
+    }
+}

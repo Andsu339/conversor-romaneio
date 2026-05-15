@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Romaneio - Sobrescrever PDFs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📄 Conversor de Romaneio <span class="badge-sobrescrever">SOBRESCREVE PDFs</span></h1>
+            <p>Converta automaticamente seus arquivos Excel em PDF (substitui versões antigas)</p>
+        </div>
+        
+        <div class="content">
+            <div class="pasta-section">
+                <h3>📁 1. Selecione a pasta principal</h3>
+                <div class="input-group">
+                    <input type="text" id="caminho" placeholder="Ex: Z:\\Producao\\CLIENTES\\PEDIDOS 2026\\">
+                    <button onclick="selecionarPasta()">📂 Escolher Pasta</button>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="total">0</div>
+                    <div class="stat-label">📊 Total Arquivos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="convertidos">0</div>
+                    <div class="stat-label">✅ Convertidos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="falhas">0</div>
+                    <div class="stat-label">❌ Falhas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="atual">0</div>
+                    <div class="stat-label">🔄 Processando</div>
+                </div>
+            </div>
+            
+            <button class="btn-converter" id="btnConverter" onclick="iniciarConversao()">
+                🚀 INICIAR CONVERSÃO (SOBRESCREVER)
+            </button>
+            
+            <div class="progress-section" id="progressSection">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill">0%</div>
+                </div>
+                <div class="status-text" id="statusMsg">Aguardando início...</div>
+            </div>
+            
+            <div class="log-area" id="logArea">
+                <div class="log-entry log-info">🟢 Sistema pronto. Os PDFs existentes serão SOBRESCRITOS!</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

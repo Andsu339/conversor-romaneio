@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# Logs
+logs/*.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Excel temporários
+~$*.xlsx
+~$*.xls
+
+# PDFs gerados (opcional - descomente se não quiser versionar PDFs)
+# *.pdf
+
+# Arquivos de configuração local
+.env
+config.local.py
+
+# Backup
+*.bak
+*.backup
+
+# Database
+*.db
+*.sqlite
